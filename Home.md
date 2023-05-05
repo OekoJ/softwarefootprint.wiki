@@ -194,16 +194,16 @@ _Jens Gröger ist Senior Researcher im Institutsbereich Produkte & Stoffströme 
 
 ## Studien
 
-* [Entwicklung und Anwendung von Bewertungsgrundlagen für ressourceneffiziente Software unter Berücksichtigung bestehender Methodik](https://www.oeko.de/publikationen/p-details/entwicklung-und-anwendung-von-bewertungsgrundlagen-fuer-ressourceneffiziente-software-unter-beruecksic){:target="_blank"}
-* [Digitaler CO2-Fußabdruck – Datensammlung zur Abschätzung von Herstellungsaufwand, Energieverbrauch und Nutzung digitaler Endgeräte und Dienste](https://www.oeko.de/publikationen/p-details/digitaler-co2-fussabdruck){:target="_blank"}
-* [Green Cloud Computing – Lebenszyklusbasierte Datenerhebung zu Umweltwirkungen des Cloud Computing](https://www.oeko.de/publikationen/p-details/green-cloud-computing){:target="_blank"}
-* [Umweltzeichen Blauer Engel für ressourcen- und energieeffiziente Softwareprodukte: Hintergrundbericht zur Entwicklung der Vergabekriterien](https://www.oeko.de/publikationen/p-details/umweltzeichen-blauer-engel-fuer-ressourcen-und-energieeffiziente-softwareprodukte){:target="_blank"}
+* [Entwicklung und Anwendung von Bewertungsgrundlagen für ressourceneffiziente Software unter Berücksichtigung bestehender Methodik](https://www.oeko.de/publikationen/p-details/entwicklung-und-anwendung-von-bewertungsgrundlagen-fuer-ressourceneffiziente-software-unter-beruecksic)
+* [Digitaler CO2-Fußabdruck – Datensammlung zur Abschätzung von Herstellungsaufwand, Energieverbrauch und Nutzung digitaler Endgeräte und Dienste](https://www.oeko.de/publikationen/p-details/digitaler-co2-fussabdruck)
+* [Green Cloud Computing – Lebenszyklusbasierte Datenerhebung zu Umweltwirkungen des Cloud Computing](https://www.oeko.de/publikationen/p-details/green-cloud-computing)
+* [Umweltzeichen Blauer Engel für ressourcen- und energieeffiziente Softwareprodukte: Hintergrundbericht zur Entwicklung der Vergabekriterien](https://www.oeko.de/publikationen/p-details/umweltzeichen-blauer-engel-fuer-ressourcen-und-energieeffiziente-softwareprodukte)
 
 ## Weitere Informationen
 
-* [Was macht mein Computer, wenn ich nicht hinschaue?](https://blog.oeko.de/was-macht-mein-computer-wenn-ich-nicht-hinschaue/){:target="_blank"}
-* [Einfluss von Software auf den Ressourcenverbrauch (Vortrag auf der Bits & Bäume-Konferenz 2018)](https://media.ccc.de/v/bub2018-102-einfluss_von_software_auf_den_ressourcenverbrauch){:target="_blank"}
+* [Was macht mein Computer, wenn ich nicht hinschaue?](https://blog.oeko.de/was-macht-mein-computer-wenn-ich-nicht-hinschaue/)
+* [Einfluss von Software auf den Ressourcenverbrauch (Vortrag auf der Bits & Bäume-Konferenz 2018)](https://media.ccc.de/v/bub2018-102-einfluss_von_software_auf_den_ressourcenverbrauch)
 
 ## Vortrag zur Anwendung des softwarefootprint.py Skriptes
 
-* [Energieverbrauch von Software - Eine Anleitung zum Selbermessen (Vortrag auf der Bits & Bäume-Konferenz 2022)](https://media.ccc.de/v/bitsundbaeume-19721-energieverbrauch-von-software-eine-anleitung-zum-selbermessen){:target="_blank"}
+* [Energieverbrauch von Software - Eine Anleitung zum Selbermessen (Vortrag auf der Bits & Bäume-Konferenz 2022)](https://media.ccc.de/v/bitsundbaeume-19721-energieverbrauch-von-software-eine-anleitung-zum-selbermessen)
