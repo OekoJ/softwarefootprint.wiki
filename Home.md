@@ -11,7 +11,7 @@ Der Stromverbrauch von Computern hängt von der Komplexität der Software ab: vo
 so wird 1 CPU-Kern 60 Sekunden lang vollständig mit Rechenoperationen ausgelastet (ein vergleichbares Programm unter MS-Betriebssystemen heißt CpuStres).
 Je mehr Kerne beansprucht werden, desto höher ist die Leistungsaufnahme des Computers. Mit der ersten Messreihe wird daher die maximale Leistungsaufnahme des Computers bestimmt. Die Anzahl der belasteten CPU-Kerne wird so lange erhöht bis alle voll ausgelastet sind. Mit einem Haushalts-Energiemessgerät misst man am Computer-Stromkabel, wie die Leistungsaufnahme steigt, bis sie stagniert. (Hinweis: Diese Messung funktioniert bei batteriebetriebenen Notebooks nur dann, wenn vorher der Akku entnommen wurde und das Gerät nur über das Netzteil betrieben wird. Wer kein Messgerät hat, kann sich als erste Näherung auch am Typenschild des Netzteils orientieren und dort die Nennleistung [Watt] als maximale Leistungsaufnahme ablesen.)
 
-<img src="https://blog.oeko.de/wp-content/uploads/2022/06/leistungsaufnahme-1020x613.png" width="600" />
+<img src="https://www.oeko.de/fileadmin/_processed_/f/6/csm_leistungsaufnahme_3f2acea5c1.png" width="600" />
 
 _Leistungsaufnahme PCs, Quelle: Öko-Institut_
 
@@ -153,7 +153,7 @@ Aufruf des Internetbrowsers von einem zweiten Terminal-Fenster aus (bevor der n�
 
 Schreibt man die Logging-Zeilen mit und überträgt sie in ein Diagramm, so ergibt sich aus den aufgezeichneten Werten schließlich das nachfolgende Bild:
 
-<img src="https://blog.oeko.de/wp-content/uploads/2022/06/vergleich-von-webseiten-1020x664.png" width="600" />
+<img src="https://www.oeko.de/fileadmin/_processed_/d/d/csm_vergleich-von-webseiten_1c1277fcbb.png" width="600" />
 
 _CO2-Emissionen beim Aufruf verschiedener Websiten, Quelle. Öko-Institut_
 
@@ -201,7 +201,7 @@ _Jens Gröger ist Senior Researcher im Institutsbereich Produkte & Stoffströme 
 
 ## Weitere Informationen
 
-* [Was macht mein Computer, wenn ich nicht hinschaue?](https://blog.oeko.de/was-macht-mein-computer-wenn-ich-nicht-hinschaue/)
+* [Was macht mein Computer, wenn ich nicht hinschaue?](https://www.oeko.de/blog/was-macht-mein-computer-wenn-ich-nicht-hinschaue/)
 * [Einfluss von Software auf den Ressourcenverbrauch (Vortrag auf der Bits & Bäume-Konferenz 2018)](https://media.ccc.de/v/bub2018-102-einfluss_von_software_auf_den_ressourcenverbrauch)
 
 ## Vortrag zur Anwendung des softwarefootprint.py Skriptes
